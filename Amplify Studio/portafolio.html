@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Amplify Studio | Portafolio</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <style>
+        /* Estilos específicos para visualizar los bloques de espacio */
+        .placeholder-box {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.5);
+            font-weight: 700;
+            background-color: var(--peach); /* Color base para visualizar */
+        }
+        /* Para simular la proporción cuadrada 1080x1080 */
+        .ratio-square { aspect-ratio: 1/1; }
+        /* Para simular 1080x1350 */
+        .ratio-portrait { aspect-ratio: 1080/1350; }
+        /* Para simular 1920x1080 */
+        .ratio-landscape { aspect-ratio: 1920/1080; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AMPLIFY<span style="color:var(--peach)">.</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="concepto.html">Concepto</a></li>
+                <li><a href="acerca.html">Acerca</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="editorial-grid">
+            <h2 class="project-title span-12">Proyecto Fotomontaje 01</h2>
+            
+            <div class="img-container span-6 ratio-square placeholder-box">IMG 1080x1080</div>
+            <div class="img-container span-6 ratio-square placeholder-box">IMG 1080x1080</div>
+            <div class="img-container span-4 ratio-square placeholder-box">IMG 1080x1080</div>
+            <div class="img-container span-4 ratio-square placeholder-box">IMG 1080x1080</div>
+            <div class="img-container span-4 ratio-square placeholder-box">IMG 1080x1080</div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
